@@ -1,0 +1,10 @@
+{
+ "publishers": [
+  {
+   "login": "larsgson",
+   "name": "make-tanakh-work",
+   "url": "https://github.com/larsgson/make-tanakh-work",
+   "analysis": "hf://datasets/bcv-commons/language-analysis/ziw"
+  }
+ ]
+}
