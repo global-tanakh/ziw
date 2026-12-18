@@ -1,5 +1,6 @@
 # The chapter format, checked on every pull request and every push to main and approved (FORMAT.md section 6). Validation only:
 # the job has read access and writes no file to the repository. Make it a required status check of main and approved.
+# (Touched 2026-12-18 so that GitHub registers the workflow for pull_request and push events in this repository.)
 name: validate
 
 on:
